@@ -1,0 +1,58 @@
+[
+    {
+        "category": "pengiriman",
+        "content": "Pengiriman untuk wilayah dalam kota biasanya memakan waktu 1-2 hari kerja, sedangkan untuk luar kota 3-5 hari kerja tergantung jasa ekspedisi yang dipilih."
+    },
+    {
+        "category": "pengiriman",
+        "content": "Kami bekerja sama dengan beberapa jasa ekspedisi seperti JNE, J&T, dan SiCepat. Ongkos kirim dihitung otomatis berdasarkan alamat tujuan dan berat barang saat checkout."
+    },
+    {
+        "category": "pengiriman",
+        "content": "Setiap pesanan yang sudah dikirim akan mendapatkan nomor resi yang bisa dipakai untuk melacak status pengiriman lewat halaman pesanan saya."
+    },
+    {
+        "category": "pengiriman",
+        "content": "Gratis ongkir berlaku untuk pembelian minimal Rp200.000 dengan tujuan pengiriman di dalam pulau Jawa."
+    },
+    {
+        "category": "pembelian",
+        "content": "Untuk melakukan pembelian, pilih produk yang diinginkan, masukkan ke keranjang, lalu lanjut ke halaman checkout untuk mengisi alamat dan memilih metode pembayaran."
+    },
+    {
+        "category": "pembelian",
+        "content": "Anda bisa mengubah jumlah barang atau menghapus item di halaman keranjang sebelum melanjutkan ke pembayaran."
+    },
+    {
+        "category": "pembelian",
+        "content": "Untuk membeli, Anda perlu membuat akun terlebih dahulu supaya pesanan dan riwayat pembelian bisa tersimpan."
+    },
+    {
+        "category": "pembayaran",
+        "content": "Metode pembayaran yang tersedia meliputi transfer bank, virtual account, e-wallet seperti OVO dan GoPay, serta kartu kredit."
+    },
+    {
+        "category": "pembayaran",
+        "content": "Pembayaran harus diselesaikan maksimal 24 jam setelah checkout. Kalau lewat batas waktu, pesanan akan otomatis dibatalkan."
+    },
+    {
+        "category": "pembayaran",
+        "content": "Setelah pembayaran berhasil, status pesanan berubah jadi diproses dan Anda akan menerima notifikasi lewat email."
+    },
+    {
+        "category": "refund",
+        "content": "Pengajuan refund dapat dilakukan maksimal 3 hari setelah barang diterima, dengan syarat barang masih dalam kondisi asli dan belum dipakai."
+    },
+    {
+        "category": "refund",
+        "content": "Untuk mengajukan refund, buka halaman pesanan, pilih pesanan terkait, lalu klik ajukan pengembalian dan isi alasan beserta foto barang."
+    },
+    {
+        "category": "refund",
+        "content": "Dana refund dikembalikan ke metode pembayaran awal dalam waktu 5-7 hari kerja setelah barang retur kami terima dan verifikasi."
+    },
+    {
+        "category": "refund",
+        "content": "Barang yang tidak bisa direfund adalah produk diskon akhir musim dan barang yang sudah dibuka kemasannya, kecuali ada kerusakan dari pihak kami."
+    }
+]
